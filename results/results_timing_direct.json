@@ -1,0 +1,83 @@
+[
+ {
+  "h": 1.0,
+  "R": 3,
+  "nodes": 3751,
+  "edges": 111916,
+  "build_s": 0.02,
+  "weights_s": 0.11,
+  "dijkstra_per_src_s": 0.001
+ },
+ {
+  "h": 1.0,
+  "R": 6,
+  "nodes": 3751,
+  "edges": 316316,
+  "build_s": 0.01,
+  "weights_s": 0.33,
+  "dijkstra_per_src_s": 0.002
+ },
+ {
+  "h": 1.0,
+  "R": 10,
+  "nodes": 3751,
+  "edges": 769004,
+  "build_s": 0.06,
+  "weights_s": 1.28,
+  "dijkstra_per_src_s": 0.003
+ },
+ {
+  "h": 0.5,
+  "R": 3,
+  "nodes": 14701,
+  "edges": 454216,
+  "build_s": 0.02,
+  "weights_s": 0.19,
+  "dijkstra_per_src_s": 0.003
+ },
+ {
+  "h": 0.5,
+  "R": 6,
+  "nodes": 14701,
+  "edges": 1323416,
+  "build_s": 0.05,
+  "weights_s": 1.01,
+  "dijkstra_per_src_s": 0.006
+ },
+ {
+  "h": 0.5,
+  "R": 10,
+  "nodes": 14701,
+  "edges": 3376904,
+  "build_s": 0.17,
+  "weights_s": 5.36,
+  "dijkstra_per_src_s": 0.013
+ },
+ {
+  "h": 0.25,
+  "R": 3,
+  "nodes": 58201,
+  "edges": 1830016,
+  "build_s": 0.08,
+  "weights_s": 0.76,
+  "dijkstra_per_src_s": 0.012
+ },
+ {
+  "h": 0.25,
+  "R": 6,
+  "nodes": 58201,
+  "edges": 5411216,
+  "build_s": 0.24,
+  "weights_s": 4.86,
+  "dijkstra_per_src_s": 0.048
+ },
+ {
+  "h": 0.25,
+  "R": 10,
+  "nodes": 58201,
+  "edges": 14122304,
+  "build_s": 1.02,
+  "weights_s": 20.68,
+  "dijkstra_per_src_s": 0.073
+ }
+]
